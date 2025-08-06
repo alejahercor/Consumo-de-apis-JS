@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App del Clima</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+ 
+  <video autoplay muted loop id="video-fondo">
+    <source src="video/clima.mp4" type="video/mp4">
+    Tu navegador no soporta video HTML5.
+  </video>
+
+
+  <div class="overlay">
+    <div class="wrapper">
+      <main class="tarjeta-buscador">
+        <h1>🌤️ App del Clima</h1>
+        <p class="descripcion">Consulta el clima actual en cualquier ciudad del mundo</p>
+
+        <input type="text" id="ciudad" placeholder="Ej: Medellín">
+        <button id="buscar">Consultar Clima</button>
+        <div id="resultado"></div>
+      </main>
+    </div>
+
+    <footer>
+      <p>Desarrollado por Jessica Alejandra Hernández y Mariana Ruiz © 2025</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+

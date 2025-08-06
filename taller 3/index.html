@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <div class="logo-box">
+      <img src="images/pngegg (1).png" alt="Pokédex Logo" class="logo">
+      <h1>Pokédex</h1>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <div class="card">
+      <p class="subtitulo">Busca tu Pokémon favorito y conoce sus habilidades</p>
+      <div class="buscador">
+        <input type="text" id="pokemon" placeholder="Nombre o número (ej: pikachu o 25)">
+        <button id="buscar">Buscar</button>
+      </div>
+      <div id="resultado" class="resultado">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Desarrollado por Jessica Alejandra Hernández y Mariana Ruiz © 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

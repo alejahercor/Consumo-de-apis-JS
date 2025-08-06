@@ -1,0 +1,87 @@
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #ffc8dd;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin: 30px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+#galeria h1 {
+  font-size: 3rem;
+  color: #9cfa80;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  text-shadow: 1px 1px 2px rgba(217, 128, 250, 0.3);
+}
+
+
+footer {
+  background-color: #ffe2ec;
+  padding: 20px 10px;
+  margin-top: 50px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color: #8b5d66;
+  font-weight: 500;
+  border-top: 1px solid #f4cdd7;
+}
+
+.card-img-top {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.btn-consultar {
+  background-color: #ffd6e0;
+  border: none;
+  color: #5e3c3c;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+}
+
+.btn-consultar:hover {
+  background-color: #f9b5c2; 
+  box-shadow: 0 6px 16px rgba(249, 181, 194, 0.5);
+  transform: scale(1.03);
+}
+
+h1 {
+  font-size: 3rem;
+  color: #1ef8ed;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  text-shadow: 1px 1px 2px rgba(217, 128, 250, 0.3);
+  text-align: center;
+}
+
